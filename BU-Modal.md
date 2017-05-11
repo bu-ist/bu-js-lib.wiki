@@ -1,5 +1,3 @@
-# BU Modal 
-
 **Authors:** Brendan Gannon, Mark Slade
 
 This is a jQuery library written for use in WordPress.  It is part of the BU JS Library plugin, meaning you can add it to your page by just referring to its handle:
